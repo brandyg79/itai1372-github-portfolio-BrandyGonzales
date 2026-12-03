@@ -1,7 +1,7 @@
 # itai1372-github-portfolio-BrandyGonzales
 # Enterprise AI Security Snapshot Audit
 
-**Student:** [Student Name]  
+**Student:** Brandy Gonzales  
 **Course:** ITAI 1372 — AI in Cybersecurity  
 **Date:** December 3, 2026  
 **System:** AI Customer Support Assistant  
