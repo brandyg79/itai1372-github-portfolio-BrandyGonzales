@@ -1,0 +1,34 @@
+{
+  "system_name": "AI Customer Support Assistant",
+  "student": "Brandy Gonzales",
+  "course": "ITAI 1372 - AI in Cybersecurity",
+  "audit_date": "2026-12-03",
+  "mission": "Provide fast, accurate support while protecting sensitive information and keeping the service reliable.",
+  "model_information": {
+    "type": "Large Language Model (LLM)",
+    "role": "Generates customer support answers from retrieved company content and customer questions",
+    "deployment": "Organization-operated AI Customer Support Assistant"
+  },
+  "data_sources": [
+    "Company FAQ Database",
+    "Product Catalog",
+    "Customer Questions"
+  ],
+  "security_controls": [
+    "Input Validation",
+    "Output Monitoring",
+    "Access Control",
+    "Audit Logging"
+  ],
+  "risk_rating": {
+    "overall": "Moderate",
+    "confidentiality": "Medium",
+    "integrity": "Medium",
+    "availability": "Low",
+    "top_threats": {
+      "Prompt Injection": "High",
+      "Data Disclosure": "Medium",
+      "Data Poisoning": "Medium"
+    }
+  }
+}
