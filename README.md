@@ -5,7 +5,7 @@
 **Course:** ITAI 1372 — AI in Cybersecurity  
 **Date:** December 3, 2026  
 **System:** AI Customer Support Assistant  
-**Repository name:** `github-portfolio`
+**Repository name:** `github-portfolio-BrandyGonzales`
 
 ## Executive Summary
 
